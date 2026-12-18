@@ -1,3 +1,7 @@
+> Fork of [MBGustav/project_IOT](https://github.com/MBGustav/project_IOT), a group project of the IoT course at ENSTA Paris.
+>
+> **My part:** the LED-matrix driver (`map_led.c` / `map_led.h`) that shows on the micro:bit the grid position of the object the robot found, its integration in the robot logic ([4edf23e](https://github.com/MBGustav/project_IOT/commit/4edf23e)), and the first version of this README with the architecture diagram ([8b4511e](https://github.com/MBGustav/project_IOT/commit/8b4511e)).
+
 # Cutebot Pro — IoT Lab
 
 ## Overview
